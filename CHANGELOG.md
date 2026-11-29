@@ -4,6 +4,17 @@ All notable changes to this project are documented in this file.
 
 The format is based on Keep a Changelog, and this project follows Semantic Versioning.
 
+## [0.2.0] - 2026-11-29
+
+### Security
+
+- Require Mint 1.11 or later within the 1.x series so consumers resolve a version with the published HTTP decoding fixes.
+- Prune unused HTTPoison, Hackney, IDNA, and TLS verification entries from the development lockfile.
+
+### Changed
+
+- Update the Tesla requirement from 1.16.x to 1.23.x. Applications that declare Tesla directly need a compatible constraint before updating Geminex.
+
 ## [0.1.1] - 2026-03-22
 
 ### Added
