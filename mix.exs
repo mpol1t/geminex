@@ -1,6 +1,6 @@
 defmodule Geminex.MixProject do
   use Mix.Project
-  @version "0.1.1"
+  @version "0.2.0"
 
   def project do
     [
@@ -45,7 +45,7 @@ defmodule Geminex.MixProject do
   defp deps do
     [
       {:jason, "~> 1.2"},
-      {:mint, "~> 1.6"},
+      {:mint, "~> 1.11"},
       {:tesla, "~> 1.23.0"},
       {:stream_data, "~> 1.4.0", only: :test},
       {:mox, "~> 1.2", only: :test},

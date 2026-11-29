@@ -7,7 +7,7 @@
 ```elixir
 def deps do
   [
-    {:geminex, "~> 0.1.1"}
+    {:geminex, "~> 0.2.0"}
   ]
 end
 ```
